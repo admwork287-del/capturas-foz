@@ -1,0 +1,41 @@
+{
+  "id": "20261216215615562-05vkh",
+  "criado_em": "2026-12-16T21:56:15.562Z",
+  "divergencia_pais": false,
+  "erro_geo": null,
+  "geolocalizacao_ip": null,
+  "geolocalizacao": {
+    "lat": -25.5478,
+    "lng": -54.5882,
+    "precisao_m": 0,
+    "qualidade": "precisa",
+    "fix_em": "2026-12-16T21:56:12.639Z",
+    "amostras_gps": 1,
+    "dispersao_m": 0,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5478&mlon=-54.5882#map=19/-25.5478/-54.5882",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5478,-54.5882,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5478,-54.5882&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5478%2C-54.5882%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5478%2C-54.5882"
+  },
+  "endereco": {
+    "logradouro": "Rua Benjamin Constant",
+    "bairro": "Centro",
+    "cep": "85851-300",
+    "cidade": "Foz do Iguaçu, Paraná",
+    "pais": "Brasil",
+    "exibicao": "Rua Benjamin Constant, Centro, Foz do Iguaçu, Paraná, Região Sul, 85851-300, Brasil",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10) Chrome/120 Mobile",
+    "idioma": null,
+    "ip": "189.1.168.12",
+    "pais_ip": "BR",
+    "cidade_ip": "S%C3%A3o%20Paulo",
+    "fuso": "America/Sao_Paulo",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
