@@ -1,0 +1,32 @@
+{
+  "id": "20261216215707792-6bfmq",
+  "criado_em": "2026-12-16T21:57:07.792Z",
+  "divergencia_pais": false,
+  "erro_geo": {
+    "codigo": 1,
+    "mensagem": "User denied Geolocation"
+  },
+  "geolocalizacao_ip": {
+    "lat": -23.5475,
+    "lng": -46.63611,
+    "origem": "ip",
+    "precisao": "cidade",
+    "cidade": "São Paulo",
+    "pais": "BR",
+    "mapa_rua": "https://www.google.com/maps?q=-23.5475,-46.63611&z=15"
+  },
+  "geolocalizacao": null,
+  "endereco": null,
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10) Chrome/120 Mobile",
+    "idioma": null,
+    "ip": "189.1.168.12",
+    "pais_ip": "BR",
+    "cidade_ip": "S%C3%A3o%20Paulo",
+    "fuso": "America/Sao_Paulo",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
