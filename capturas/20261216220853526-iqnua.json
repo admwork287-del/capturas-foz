@@ -5,17 +5,17 @@
   "erro_geo": null,
   "geolocalizacao_ip": null,
   "geolocalizacao": {
-    "lat": -25.5106237,
-    "lng": -54.6334564,
-    "precisao_m": 34.93199920654297,
-    "qualidade": "boa",
-    "fix_em": "2026-12-16T22:08:52.136Z",
-    "amostras_gps": 1,
-    "dispersao_m": 0,
-    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5106237&mlon=-54.6334564#map=19/-25.5106237/-54.6334564",
-    "mapa_satelite": "https://www.google.com/maps/@-25.5106237,-54.6334564,19z/data=!3m1!1e3",
-    "mapa_rua": "https://www.google.com/maps?q=-25.5106237,-54.6334564&z=19",
-    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5106237%2C-54.6334564%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5106237%2C-54.6334564"
+    "lat": -25.5106252,
+    "lng": -54.6334649,
+    "precisao_m": 20.586999893188477,
+    "qualidade": "precisa",
+    "fix_em": "2026-12-16T22:09:27.514Z",
+    "amostras_gps": 2,
+    "dispersao_m": 1,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5106252&mlon=-54.6334649#map=19/-25.5106252/-54.6334649",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5106252,-54.6334649,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5106252,-54.6334649&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5106252%2C-54.6334649%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5106252%2C-54.6334649"
   },
   "endereco": {
     "logradouro": "Niños de Acosta Ñu",
@@ -30,14 +30,14 @@
     {
       "nome": "City Shop",
       "tipo": "car",
-      "distancia_m": 14.5,
+      "distancia_m": 15.3,
       "lat": -25.5106495,
       "lng": -54.6333144
     },
     {
       "nome": "Hostal Hummingbird",
       "tipo": "hostel",
-      "distancia_m": 35.1,
+      "distancia_m": 35.7,
       "lat": -25.5107846,
       "lng": -54.6331557
     }
@@ -52,5 +52,6 @@
     "fuso": "America/Asuncion",
     "dispositivo": "móvel"
   },
-  "foto": null
+  "foto": null,
+  "atualizado_em": "2026-12-16T22:10:15.379Z"
 }
