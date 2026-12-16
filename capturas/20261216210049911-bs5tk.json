@@ -1,0 +1,19 @@
+{
+  "id": "20261216210049911-bs5tk",
+  "criado_em": "2026-12-16T21:00:49.911Z",
+  "divergencia_pais": false,
+  "geolocalizacao": null,
+  "endereco": null,
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "186.191.138.192",
+    "pais_ip": "PY",
+    "cidade_ip": "San%20Lorenzo",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": "https://raw.githubusercontent.com/admwork287-del/capturas-foz/main/capturas/img/20261216210049911-bs5tk.jpg"
+}
