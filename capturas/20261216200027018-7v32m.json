@@ -1,0 +1,29 @@
+{
+  "id": "20261216200027018-7v32m",
+  "criado_em": "2026-12-16T20:00:27.018Z",
+  "geolocalizacao": {
+    "lat": -25.5478,
+    "lng": -54.5882,
+    "precisao_m": null,
+    "fix_em": "2026-12-16T20:00:25.025Z"
+  },
+  "endereco": {
+    "logradouro": "Rua Benjamin Constant",
+    "bairro": "Centro",
+    "cep": "85851-300",
+    "cidade": "Foz do Iguaçu, Paraná",
+    "pais": "Brasil",
+    "fonte": "Nominatim/OSM"
+  },
+  "contexto": {
+    "pagina": "http://localhost:4599/",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+    "idioma": "pt-BR",
+    "ip": null,
+    "pais_ip": null,
+    "cidade_ip": null,
+    "fuso": null,
+    "dispositivo": "desktop"
+  },
+  "foto": "https://raw.githubusercontent.com/admwork287-del/capturas-foz/main/capturas/img/20261216200027018-7v32m.jpg"
+}
