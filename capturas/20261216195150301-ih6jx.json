@@ -1,0 +1,29 @@
+{
+  "id": "20261216195150301-ih6jx",
+  "criado_em": "2026-12-16T19:51:50.301Z",
+  "geolocalizacao": {
+    "lat": -25.5478,
+    "lng": -54.5882,
+    "precisao_m": 12,
+    "fix_em": "2026-12-16T19:51:50.299Z"
+  },
+  "endereco": {
+    "logradouro": "Rua Benjamin Constant",
+    "bairro": "Centro",
+    "cep": "85851-300",
+    "cidade": "Foz do Iguaçu, Paraná",
+    "pais": "Brasil",
+    "fonte": "Nominatim/OSM"
+  },
+  "contexto": {
+    "pagina": "http://local/noticia",
+    "user_agent": "TesteLocal/1.0 (iPhone)",
+    "idioma": "pt-BR",
+    "ip": null,
+    "pais_ip": null,
+    "cidade_ip": null,
+    "fuso": null,
+    "dispositivo": "desktop"
+  },
+  "foto": null
+}
