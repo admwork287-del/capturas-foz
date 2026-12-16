@@ -1,0 +1,41 @@
+{
+  "id": "20261216221024048-6ml1w",
+  "criado_em": "2026-12-16T22:10:24.048Z",
+  "divergencia_pais": false,
+  "erro_geo": null,
+  "geolocalizacao_ip": null,
+  "geolocalizacao": {
+    "lat": -25.5106182,
+    "lng": -54.6334784,
+    "precisao_m": 30.531999588012695,
+    "qualidade": "boa",
+    "fix_em": "2026-12-16T22:10:22.922Z",
+    "amostras_gps": 1,
+    "dispersao_m": 0,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5106182&mlon=-54.6334784#map=19/-25.5106182/-54.6334784",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5106182,-54.6334784,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5106182,-54.6334784&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5106182%2C-54.6334784%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5106182%2C-54.6334784"
+  },
+  "endereco": {
+    "logradouro": "Niños de Acosta Ñu",
+    "bairro": "Pablo Rojas",
+    "cep": "100130",
+    "cidade": "Cidade do Leste, Alto Paraná",
+    "pais": "Paraguai",
+    "exibicao": "City Shop, Niños de Acosta Ñu, Pablo Rojas, Cidade do Leste, Alto Paraná, Región Oriental, 100130, Paraguai",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "45.161.236.208",
+    "pais_ip": "PY",
+    "cidade_ip": "Ciudad%20del%20Este",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
