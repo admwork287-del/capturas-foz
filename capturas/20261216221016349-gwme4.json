@@ -1,0 +1,29 @@
+{
+  "id": "20261216221016349-gwme4",
+  "criado_em": "2026-12-16T22:10:16.349Z",
+  "divergencia_pais": false,
+  "erro_geo": null,
+  "geolocalizacao_ip": {
+    "lat": -25.5036,
+    "lng": -54.65067,
+    "origem": "ip",
+    "precisao": "cidade",
+    "cidade": "Ciudad del Este",
+    "pais": "PY",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5036,-54.65067&z=15"
+  },
+  "geolocalizacao": null,
+  "endereco": null,
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "45.161.236.208",
+    "pais_ip": "PY",
+    "cidade_ip": "Ciudad%20del%20Este",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": "https://raw.githubusercontent.com/admwork287-del/capturas-foz/main/capturas/img/20261216221016349-gwme4.jpg"
+}
