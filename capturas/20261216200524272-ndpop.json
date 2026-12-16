@@ -1,0 +1,29 @@
+{
+  "id": "20261216200524272-ndpop",
+  "criado_em": "2026-12-16T20:05:24.272Z",
+  "geolocalizacao": {
+    "lat": 0,
+    "lng": 0,
+    "precisao_m": null,
+    "fix_em": null
+  },
+  "endereco": {
+    "logradouro": "",
+    "bairro": "",
+    "cep": "",
+    "cidade": "",
+    "pais": "",
+    "fonte": "Nominatim/OSM"
+  },
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "45.161.236.208",
+    "pais_ip": "PY",
+    "cidade_ip": "Ciudad%20del%20Este",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": "https://raw.githubusercontent.com/admwork287-del/capturas-foz/main/capturas/img/20261216200524272-ndpop.jpg"
+}
