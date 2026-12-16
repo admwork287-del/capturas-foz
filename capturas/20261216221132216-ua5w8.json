@@ -1,0 +1,63 @@
+{
+  "id": "20261216221132216-ua5w8",
+  "criado_em": "2026-12-16T22:11:32.216Z",
+  "divergencia_pais": false,
+  "erro_geo": null,
+  "geolocalizacao_ip": null,
+  "geolocalizacao": {
+    "lat": -25.5106419,
+    "lng": -54.6334756,
+    "precisao_m": 25.309999465942383,
+    "qualidade": "boa",
+    "fix_em": "2026-12-16T22:11:29.949Z",
+    "amostras_gps": 1,
+    "dispersao_m": 0,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5106419&mlon=-54.6334756#map=19/-25.5106419/-54.6334756",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5106419,-54.6334756,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5106419,-54.6334756&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5106419%2C-54.6334756%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5106419%2C-54.6334756"
+  },
+  "endereco": {
+    "logradouro": "Niños de Acosta Ñu",
+    "bairro": "Pablo Rojas",
+    "cep": "100130",
+    "cidade": "Cidade do Leste, Alto Paraná",
+    "pais": "Paraguai",
+    "exibicao": "City Shop, Niños de Acosta Ñu, Pablo Rojas, Cidade do Leste, Alto Paraná, Región Oriental, 100130, Paraguai",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [
+    {
+      "nome": "City Shop",
+      "tipo": "car",
+      "distancia_m": 16.2,
+      "lat": -25.5106495,
+      "lng": -54.6333144
+    },
+    {
+      "nome": "Hostal Hummingbird",
+      "tipo": "hostel",
+      "distancia_m": 35.8,
+      "lat": -25.5107846,
+      "lng": -54.6331557
+    },
+    {
+      "nome": "Oviedo",
+      "tipo": "yes",
+      "distancia_m": 79.5,
+      "lat": -25.5109992,
+      "lng": -54.634162
+    }
+  ],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "45.161.236.208",
+    "pais_ip": "PY",
+    "cidade_ip": "Ciudad%20del%20Este",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
