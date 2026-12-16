@@ -1,0 +1,56 @@
+{
+  "id": "20261216220853526-iqnua",
+  "criado_em": "2026-12-16T22:08:53.526Z",
+  "divergencia_pais": false,
+  "erro_geo": null,
+  "geolocalizacao_ip": null,
+  "geolocalizacao": {
+    "lat": -25.5106237,
+    "lng": -54.6334564,
+    "precisao_m": 34.93199920654297,
+    "qualidade": "boa",
+    "fix_em": "2026-12-16T22:08:52.136Z",
+    "amostras_gps": 1,
+    "dispersao_m": 0,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5106237&mlon=-54.6334564#map=19/-25.5106237/-54.6334564",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5106237,-54.6334564,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5106237,-54.6334564&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5106237%2C-54.6334564%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5106237%2C-54.6334564"
+  },
+  "endereco": {
+    "logradouro": "Niños de Acosta Ñu",
+    "bairro": "Pablo Rojas",
+    "cep": "100130",
+    "cidade": "Cidade do Leste, Alto Paraná",
+    "pais": "Paraguai",
+    "exibicao": "City Shop, Niños de Acosta Ñu, Pablo Rojas, Cidade do Leste, Alto Paraná, Región Oriental, 100130, Paraguai",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [
+    {
+      "nome": "City Shop",
+      "tipo": "car",
+      "distancia_m": 14.5,
+      "lat": -25.5106495,
+      "lng": -54.6333144
+    },
+    {
+      "nome": "Hostal Hummingbird",
+      "tipo": "hostel",
+      "distancia_m": 35.1,
+      "lat": -25.5107846,
+      "lng": -54.6331557
+    }
+  ],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "45.161.236.208",
+    "pais_ip": "PY",
+    "cidade_ip": "Ciudad%20del%20Este",
+    "fuso": "America/Asuncion",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
