@@ -1,0 +1,57 @@
+{
+  "id": "20261216201024395-72wcq",
+  "criado_em": "2026-12-16T20:10:24.395Z",
+  "geolocalizacao": {
+    "lat": -25.5478,
+    "lng": -54.5882,
+    "precisao_m": 8,
+    "fix_em": null,
+    "amostras_gps": 4,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5478&mlon=-54.5882#map=19/-25.5478/-54.5882",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5478,-54.5882,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5478,-54.5882&z=19"
+  },
+  "endereco": {
+    "logradouro": "Rua Benjamin Constant",
+    "bairro": "Centro",
+    "cep": "85851-300",
+    "cidade": "Foz do Iguaçu, Paraná",
+    "pais": "Brasil",
+    "exibicao": "Rua Benjamin Constant, Centro, Foz do Iguaçu, Paraná, Região Sul, 85851-300, Brasil",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [
+    {
+      "nome": "Edifício Foz do Iguaçu",
+      "tipo": "edificação",
+      "distancia_m": 26.2,
+      "lat": -25.5479286,
+      "lng": -54.5884194
+    },
+    {
+      "nome": "Cartório",
+      "tipo": "government",
+      "distancia_m": 32.6,
+      "lat": -25.5475246,
+      "lng": -54.5880875
+    },
+    {
+      "nome": "Fundação Cultural de Foz do Iguaçu",
+      "tipo": "library",
+      "distancia_m": 56.3,
+      "lat": -25.5473552,
+      "lng": -54.588469
+    }
+  ],
+  "contexto": {
+    "pagina": "teste-ref",
+    "user_agent": "curl/8.7.1",
+    "idioma": null,
+    "ip": null,
+    "pais_ip": null,
+    "cidade_ip": null,
+    "fuso": null,
+    "dispositivo": "desktop"
+  },
+  "foto": null
+}
