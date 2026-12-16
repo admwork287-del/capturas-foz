@@ -1,0 +1,32 @@
+{
+  "id": "20261216223125989-x63ds",
+  "criado_em": "2026-12-16T22:31:25.989Z",
+  "divergencia_pais": false,
+  "erro_geo": {
+    "codigo": 1,
+    "mensagem": "User denied Geolocation"
+  },
+  "geolocalizacao_ip": {
+    "lat": -4.56889,
+    "lng": -44.59194,
+    "origem": "ip",
+    "precisao": "cidade",
+    "cidade": "Pedreiras",
+    "pais": "BR",
+    "mapa_rua": "https://www.google.com/maps?q=-4.56889,-44.59194&z=15"
+  },
+  "geolocalizacao": null,
+  "endereco": null,
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "idioma": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+    "ip": "186.227.215.58",
+    "pais_ip": "BR",
+    "cidade_ip": "Pedreiras",
+    "fuso": "America/Fortaleza",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
