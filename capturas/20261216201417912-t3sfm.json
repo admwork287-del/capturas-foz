@@ -1,0 +1,39 @@
+{
+  "id": "20261216201417912-t3sfm",
+  "criado_em": "2026-12-16T20:14:17.912Z",
+  "divergencia_pais": true,
+  "geolocalizacao": {
+    "lat": -25.5097,
+    "lng": -54.6111,
+    "precisao_m": 11,
+    "qualidade": "precisa",
+    "fix_em": null,
+    "amostras_gps": 1,
+    "dispersao_m": null,
+    "mapa_osm": "https://www.openstreetmap.org/?mlat=-25.5097&mlon=-54.6111#map=19/-25.5097/-54.6111",
+    "mapa_satelite": "https://www.google.com/maps/@-25.5097,-54.6111,19z/data=!3m1!1e3",
+    "mapa_rua": "https://www.google.com/maps?q=-25.5097,-54.6111&z=19",
+    "whatsapp": "https://wa.me/?text=Local%3A%20-25.5097%2C-54.6111%20https%3A%2F%2Fwww.google.com%2Fmaps%3Fq%3D-25.5097%2C-54.6111"
+  },
+  "endereco": {
+    "logradouro": "Avenida Monseñor Rodríguez",
+    "bairro": "Microcentro",
+    "cep": "100135",
+    "cidade": "Cidade do Leste, Alto Paraná",
+    "pais": "Paraguai",
+    "exibicao": "Avenida Monseñor Rodríguez, Microcentro, Cidade do Leste, Alto Paraná, Región Oriental, 100135, Paraguai",
+    "fonte": "Nominatim/OSM"
+  },
+  "referencias": [],
+  "contexto": {
+    "pagina": "py",
+    "user_agent": "curl/8.7.1",
+    "idioma": null,
+    "ip": null,
+    "pais_ip": "BR",
+    "cidade_ip": null,
+    "fuso": null,
+    "dispositivo": "desktop"
+  },
+  "foto": null
+}
