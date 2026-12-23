@@ -1,0 +1,32 @@
+{
+  "id": "20261223180026734-ygv98",
+  "criado_em": "2026-12-23T18:00:26.734Z",
+  "divergencia_pais": false,
+  "erro_geo": {
+    "codigo": 1,
+    "mensagem": "User denied Geolocation"
+  },
+  "geolocalizacao_ip": {
+    "lat": -3.71722,
+    "lng": -38.54306,
+    "origem": "ip",
+    "precisao": "cidade",
+    "cidade": "Fortaleza",
+    "pais": "BR",
+    "mapa_rua": "https://www.google.com/maps?q=-3.71722,-38.54306&z=15"
+  },
+  "geolocalizacao": null,
+  "endereco": null,
+  "referencias": [],
+  "contexto": {
+    "pagina": "https://g1-globo-noticias.vercel.app/",
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "idioma": "pt-BR,pt;q=0.9",
+    "ip": "172.225.193.43",
+    "pais_ip": "BR",
+    "cidade_ip": "Fortaleza",
+    "fuso": "America/Fortaleza",
+    "dispositivo": "móvel"
+  },
+  "foto": null
+}
